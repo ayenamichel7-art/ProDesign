@@ -21,7 +21,7 @@ qrcode = "0.14"
 walkdir = "2.5"
 chrono = { version = "0.4", features = ["serde"] }
 printpdf = { version = "0.7", features = ["embedded_images"] }
-reqwest = { version = "0.11", features = ["json"] } # Keep 0.11 for stability with Axum 0.7
+reqwest = { version = "0.11", features = ["json"] } # Keep 0.13 for stability with Axum 0.7
 textwrap = "0.16"
 anyhow = "1.0"
 time = "0.3.37"
