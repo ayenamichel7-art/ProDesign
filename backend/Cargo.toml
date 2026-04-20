@@ -26,7 +26,7 @@ textwrap = "0.16"
 anyhow = "1.0"
 time = "0.3.37"
 jsonwebtoken = "10.0"
-bcrypt = "0.15"
+bcrypt = "0.19"
 # time-core est verrouillé par la version de time ci-dessus
 rand = "0.9"
 regex = "1.11"
