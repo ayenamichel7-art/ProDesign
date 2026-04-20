@@ -28,7 +28,7 @@ time = "0.3.37"
 jsonwebtoken = "10.0"
 bcrypt = "0.15"
 # time-core est verrouillé par la version de time ci-dessus
-rand = "0.9"
+rand = "0.10"
 regex = "1.11"
 sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono"] }
 rust-s3 = "0.34"
