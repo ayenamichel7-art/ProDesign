@@ -5,7 +5,7 @@ edition = "2021"
 description = "Headless Adobe-Killer Auto-Edit Engine"
 
 [dependencies]
-tokio = { version = "1.43", features = ["full"] }
+tokio = { version = "1.52", features = ["full"] }
 axum = { version = "0.7", features = ["multipart", "macros", "ws"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
